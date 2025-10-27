@@ -1,0 +1,34 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "ee6168206fe0f99ba138522cecdaa717"
+application_url = "https://roles-authority-blackberry-expenses.trycloudflare.com"
+embedded = true
+name = "next-test-app"
+handle = "next-test-app-5"
+
+[build]
+automatically_update_urls_on_dev = true
+dev_store_url = "karan-working.myshopify.com"
+include_config_on_deploy = true
+
+[webhooks]
+api_version = "2025-04"
+
+[access.admin]
+direct_api_mode = "offline"
+embedded_app_direct_api_access = true
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_products"
+use_legacy_install_flow = false
+
+[auth]
+redirect_urls = [
+  "https://roles-authority-blackberry-expenses.trycloudflare.com/auth/callback",
+  "https://roles-authority-blackberry-expenses.trycloudflare.com/auth/shopify/callback",
+  "https://roles-authority-blackberry-expenses.trycloudflare.com/api/auth/callback"
+]
+
+[pos]
+embedded = false
